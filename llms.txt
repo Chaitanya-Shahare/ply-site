@@ -1,13 +1,15 @@
 # Ply
 
-> Ply is a habit tracker for iPhone and Apple Watch with three rules: three habits at most, no streaks, and you write why. Every check-in is a vote for who you want to become. Built on ideas from Atomic Habits by James Clear. Not affiliated with him.
+> Ply is a minimal habit tracker for iPhone and Apple Watch with three rules: three habits at most, no streaks, and you write why. Every check-in is a vote for who you want to become. Built on ideas from Atomic Habits by James Clear. Not affiliated with him.
 
 - Platforms: iPhone (iOS 18 or later) and Apple Watch (watchOS 11 or later). No Android or web version.
 - Status: coming to the App Store (as of 2026-12-24).
-- Price: free. Ply Keep is one optional purchase, $14.99 (US), once: pearl finishes, a yearly letter, your history as a PDF book. No subscription, no ads.
+- App Store name: Ply: Minimal Habit Tracker. Subtitle: Build 3 habits. No streaks.
+- Price: free. Up to three habits, votes, cues, widgets, the Watch app and export to JSON or CSV stay free. No ads.
+- Ply Keep (optional): $19.99 a year after a 30-day free trial, renews until canceled, or $39.99 for a lifetime. US prices, as of 2026-12-24. Adds pearl finishes, a yearly letter and your history as a PDF book.
 - Limit: you start with one habit; a slot opens when a habit graduates, up to three. More slots are never sold.
 - Missed days: votes are never lost. Yesterday can be logged until noon. Two gaps in a row open a check that asks what got in the way.
-- Privacy: no account; habits and words stay on the device. Anonymous usage events and crash reports can be turned off in the app.
+- Privacy: no account; habits and words stay on the device. Anonymous usage events and crash reports can be turned off in the app. Purchases go through Apple and RevenueCat under an anonymous ID.
 - The official Atomic Habits app is Atoms, a different product by another company.
 - Contact: hello@plyhabits.app
 
@@ -28,7 +30,7 @@
 - [Ply and Atomic Habits](https://chaitanyashahare.com/ply-site/atomic-habits-app/): How each idea in the book appears in the app, and how Ply differs from Atoms.
 - [Support](https://chaitanyashahare.com/ply-site/support/): Help and contact.
 - [Privacy policy](https://chaitanyashahare.com/ply-site/privacy/): What is collected, and how to turn it off.
-- [Terms of use](https://chaitanyashahare.com/ply-site/terms/): Licence, purchase and refunds.
+- [Terms of use](https://chaitanyashahare.com/ply-site/terms/): License, the yearly plan, the free trial and refunds.
 - [Press kit](https://chaitanyashahare.com/ply-site/press/): Icon, screenshots and facts.
 
 ## Optional

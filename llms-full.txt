@@ -1,13 +1,15 @@
 # Ply
 
-> Ply is a habit tracker for iPhone and Apple Watch with three rules: three habits at most, no streaks, and you write why. Every check-in is a vote for who you want to become. Built on ideas from Atomic Habits by James Clear. Not affiliated with him.
+> Ply is a minimal habit tracker for iPhone and Apple Watch with three rules: three habits at most, no streaks, and you write why. Every check-in is a vote for who you want to become. Built on ideas from Atomic Habits by James Clear. Not affiliated with him.
 
 - Platforms: iPhone (iOS 18 or later) and Apple Watch (watchOS 11 or later). No Android or web version.
 - Status: coming to the App Store (as of 2026-12-24).
-- Price: free. Ply Keep is one optional purchase, $14.99 (US), once: pearl finishes, a yearly letter, your history as a PDF book. No subscription, no ads.
+- App Store name: Ply: Minimal Habit Tracker. Subtitle: Build 3 habits. No streaks.
+- Price: free. Up to three habits, votes, cues, widgets, the Watch app and export to JSON or CSV stay free. No ads.
+- Ply Keep (optional): $19.99 a year after a 30-day free trial, renews until canceled, or $39.99 for a lifetime. US prices, as of 2026-12-24. Adds pearl finishes, a yearly letter and your history as a PDF book.
 - Limit: you start with one habit; a slot opens when a habit graduates, up to three. More slots are never sold.
 - Missed days: votes are never lost. Yesterday can be logged until noon. Two gaps in a row open a check that asks what got in the way.
-- Privacy: no account; habits and words stay on the device. Anonymous usage events and crash reports can be turned off in the app.
+- Privacy: no account; habits and words stay on the device. Anonymous usage events and crash reports can be turned off in the app. Purchases go through Apple and RevenueCat under an anonymous ID.
 - The official Atomic Habits app is Atoms, a different product by another company.
 - Contact: hello@plyhabits.app
 
@@ -21,11 +23,15 @@
 
 **What does “Showed up” mean?** It’s the two-minute version you chose when you set the habit up, like reading one page. It counts as one vote, the same as “Did it”.
 
-**Is Ply free?** Yes. Habits, votes, graduation letters, widgets, the Watch app and data export are free. Ply Keep is one optional purchase ($14.99, once) that adds pearl finishes, a yearly letter and your history as a book.
+**What makes Ply a minimal habit tracker?** There’s less to look after. You get one screen, three habits at most and two buttons per habit. There are no charts to read, no badges and no percentages. If you want to log ten things a day, a different daily habit tracker will suit you better.
+
+**Is Ply free?** Yes, and not as a trial. Three habits, every vote, cues, widgets, the Watch app and export to JSON or CSV stay free for good. Ply Keep is optional: $19.99 a year after a 30-day free trial, or $39.99 for a lifetime. It adds pearl finishes, a yearly letter and your history as a book.
+
+**What happens if I stop paying for Ply Keep?** You lose the Keep extras. Your habits, votes and answers stay, and the free app carries on as before. The yearly plan renews until you cancel it in your Apple Account settings. How to cancel.
 
 **Which devices does it run on?** iPhones with iOS 18 or later and Apple Watch with watchOS 11 or later. The Watch app works with your iPhone. There’s no Android or web version.
 
-**Where is my data?** On your iPhone. There’s no account. Ply sends anonymous usage events and crash reports, never your words, and you can turn that off in the app. Read the privacy policy.
+**Where is my data?** On your iPhone. There’s no account. Ply sends anonymous usage events and crash reports, never your words, and you can turn that off in the app. Purchases go through Apple and RevenueCat under an anonymous ID. Read the privacy policy.
 
 ## Identity-based habits, with 24 examples
 

@@ -6,12 +6,16 @@ Ply is an iPhone and Apple Watch habit tracker that holds three habits at most, 
 Short
 Ply is a habit app with three rules: three habits at most, no streaks, you write why. Every check-in is a vote for who you want to become. When a habit runs on its own, it graduates with a letter built from your own words, and the next slot opens. Built on the ideas in Atomic Habits by James Clear. Not affiliated.
 
+App Store name
+Ply: Minimal Habit Tracker
+Build 3 habits. No streaks.
+
 Name
 Ply, rhymes with fly. To ply is to work at something steadily. A ply is one thin layer. Three-ply holds three strands.
 
 Details
 Platform: iPhone (iOS 18 or later), Apple Watch (watchOS 11 or later)
-Price: free. Ply Keep is one optional purchase, $14.99, once.
+Price: free. Ply Keep is optional: $19.99 a year after a 30-day free trial, or $39.99 for a lifetime (US).
 Account: none. Data stays on the device.
 Category: Productivity
 Maker: Chaitanya Shahare
