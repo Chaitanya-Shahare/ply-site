@@ -1,0 +1,413 @@
+# Ply
+
+> Ply is a habit tracker for iPhone and Apple Watch with three rules: three habits at most, no streaks, and you write why. Every check-in is a vote for who you want to become. Built on ideas from Atomic Habits by James Clear. Not affiliated with him.
+
+- Platforms: iPhone (iOS 18 or later) and Apple Watch (watchOS 11 or later). No Android or web version.
+- Status: coming to the App Store (as of 2026-12-24).
+- Price: free. Ply Keep is one optional purchase, $14.99 (US), once: pearl finishes, a yearly letter, your history as a PDF book. No subscription, no ads.
+- Limit: you start with one habit; a slot opens when a habit graduates, up to three. More slots are never sold.
+- Missed days: votes are never lost. Yesterday can be logged until noon. Two gaps in a row open a check that asks what got in the way.
+- Privacy: no account; habits and words stay on the device. Anonymous usage events and crash reports can be turned off in the app.
+- The official Atomic Habits app is Atoms, a different product by another company.
+- Contact: hello@plyhabits.app
+
+## Questions about Ply
+
+**Is Ply the official Atomic Habits app?** No. The official app is Atoms, from James Clear’s own company. Ply is independent. It’s built on ideas from the book and says which chapter each one comes from. See the book’s ideas next to Ply’s screens.
+
+**Why only three habits?** A habit has to be established before it can be improved, and three at once is already a lot to establish. You start with one. When it runs without thinking, it graduates and the next slot opens. The limit is the same for everyone, and more slots are never sold.
+
+**What happens when I miss a day?** Your votes stay. The day shows as a gap, and you can still log yesterday until noon. Miss twice in a row and Ply asks what got in the way, then offers one fix: move the cue, make it smaller, or mark the days as paused if life happened.
+
+**What does “Showed up” mean?** It’s the two-minute version you chose when you set the habit up, like reading one page. It counts as one vote, the same as “Did it”.
+
+**Is Ply free?** Yes. Habits, votes, graduation letters, widgets, the Watch app and data export are free. Ply Keep is one optional purchase ($14.99, once) that adds pearl finishes, a yearly letter and your history as a book.
+
+**Which devices does it run on?** iPhones with iOS 18 or later and Apple Watch with watchOS 11 or later. The Watch app works with your iPhone. There’s no Android or web version.
+
+**Where is my data?** On your iPhone. There’s no account. Ply sends anonymous usage events and crash reports, never your words, and you can turn that off in the app. Read the privacy policy.
+
+## Identity-based habits, with 24 examples
+
+Source: https://chaitanya-shahare.github.io/ply-site/learn/identity-based-habits/ (updated 2026-12-24)
+
+An identity-based habit starts from the person you want to become, then uses small actions as evidence. “I want to read 30 books” is an outcome. “I’m a reader” is an identity, and one page tonight is proof of it. The idea comes from chapter 2 of Atomic Habits by James Clear.
+
+### What identity-based habits are
+
+Clear describes three layers of change. The outer layer is outcomes: a finish line, a number on a scale. The middle layer is process: the plan, the routine. The inner layer is identity: what you believe about yourself. Most people start on the outside. They pick a result and hope the behavior follows.
+
+Starting from the inside changes the question you ask on a tired evening. “Will ten minutes get me to a half marathon?” has a discouraging answer. “What would a runner do right now?” has a useful one: shoes on, out of the door, even for one street.
+
+His process has two steps. Decide who you want to be. Then prove it to yourself with small wins. He compares each action to a vote for that person. No single vote settles it, and you don’t need all of them. You need most of them, over time.
+
+### 24 identity-based habit examples
+
+Each row pairs an identity with a habit you can repeat and a version that takes about two minutes. The small version is there for bad days, and it still counts as a vote.
+
+| I am a… | So I… | On a bad day |
+|---|---|---|
+| reader | read 10 pages after my coffee | read 1 page |
+| runner | run for 20 minutes after work | put my shoes on and step outside |
+| writer | write 300 words before email | write one sentence |
+| calm person | breathe slowly for 5 minutes after brushing my teeth | take 3 slow breaths |
+| early riser | open the curtains when the alarm goes | sit up, feet on the floor |
+| cook | make dinner from scratch on weeknights | chop one vegetable |
+| strong person | lift for 30 minutes after work | do one set of push-ups |
+| walker | walk for 20 minutes after lunch | walk to the end of the street |
+| musician | practice guitar for 20 minutes after dinner | tune it and play one chord |
+| language learner | study Spanish for 15 minutes on the train | review 3 words |
+| tidy person | reset the kitchen after dinner | clear one surface |
+| saver | log what I spent after dinner | log one purchase |
+| good friend | call someone on my walk home | send one message |
+| present parent | play for 20 minutes after school, phone away | ask one question and listen |
+| good sleeper | leave my phone in the hall at 10 | plug it in outside the bedroom |
+| flexible person | stretch for 10 minutes before bed | touch my toes once |
+| artist | draw for 20 minutes after dinner | draw one line |
+| gardener | spend 15 minutes with the plants each morning | water one pot |
+| maker | work on my project for 30 minutes at 7 | open the file |
+| student | study for 45 minutes after class | open my notes |
+| grateful person | write three good things at night | write one |
+| hydrated person | drink a glass of water with each meal | fill the glass |
+| journaler | write a page after closing my laptop | write the date and one line |
+| meditator | sit for 10 minutes after my shower | sit down and close my eyes |
+
+If one of these fits, put it in the habit builder and change the parts that don’t.
+
+### How to choose an identity that holds
+
+- Name a person, then check for a hidden result. “Someone who has lost 10 kilos” is a result in disguise. Ask who gets that result. A person who cooks at home, perhaps, or a walker.
+
+- Say it in a word or two. Reader. Calm person. If it needs a sentence, you’ll forget it by Thursday.
+
+- Find the smallest proof. Pick an action that would count as evidence even on your worst day. The two-minute rule is the quickest way to get there.
+
+- Give it a fixed moment. “After my coffee” works better than “in the morning”. That’s habit stacking.
+
+- Write down why. One line in your own words. You’ll want it in week three, when the novelty has gone.
+
+### Where identity-based habits go wrong
+
+Declaring it without acting. Saying “I’m a writer” every morning and writing nothing teaches you the opposite. The action comes first and the belief follows it.
+
+Collecting identities. Reader, runner, cook, meditator and early riser, all starting Monday. Research on planning points the same way: in work by Dalton and Spiller, making specific plans helped with one goal, and the benefit generally didn’t extend to several goals at once. Pick one.
+
+Holding it too tightly. Clear warns about this near the end of the book. If “I’m a runner” is all you are, an injury takes more than your training. Choose a version that can bend: someone who looks after their body can swim for a month.
+
+### Tracking identity instead of streaks
+
+If each action is a vote, the natural record is a count of votes. A streak asks whether you’ve been perfect lately. A count asks how much evidence you have. Forty votes and three gaps still says reader.
+
+Ply works this way. Each habit belongs to an identity, and the small version counts the same as the full one. Your total stays put when you miss a day. More on that in habit tracking without streaks.
+
+Sources:
+- Clear, J. (2018). Atomic Habits. Avery. https://jamesclear.com/atomic-habits
+- Clear, J. Identity-based habits. jamesclear.com. https://jamesclear.com/identity-based-habits
+- Dalton, A. N., & Spiller, S. A. (2012). Too much of a good thing: the benefits of implementation intentions depend on the number of goals. Journal of Consumer Research, 39(3), 600–614. https://doi.org/10.1086/664500
+
+## The two-minute rule: make the habit small enough to start
+
+Source: https://chaitanya-shahare.github.io/ply-site/learn/two-minute-rule/ (updated 2026-12-24)
+
+The two-minute rule says a new habit should take less than two minutes to do. “Read before bed” becomes “read one page”. The point is to practice starting, because you can’t improve a habit you don’t have yet. It comes from chapter 13 of Atomic Habits.
+
+### What the two-minute rule means
+
+Take the habit you want and cut it down until it fits in two minutes. You’re looking for the entrance to the habit. Running three miles has an entrance: tying your shoes. Once you’re through it, the rest is easier to continue than it was to begin.
+
+The rule fixes a common mistake, which is optimizing something that doesn’t exist yet. People research the right training plan before they’ve gone out four days in a row. Clear’s order is establish first, improve later.
+
+### Two rules share this name
+
+David Allen’s two-minute rule, from Getting Things Done, is about tasks: if something takes less than two minutes, do it now instead of writing it down. Clear’s is about habits: make the new one small enough to finish in two minutes. He credits Allen for the phrase. If you came here to clear your inbox, you want Allen’s.
+
+### 20 two-minute rule examples
+
+| The habit | The two-minute version |
+|---|---|
+| Read before bed | Read one page |
+| Run three miles | Tie my running shoes |
+| Do 30 minutes of yoga | Take out the mat |
+| Study for class | Open my notes |
+| Fold the laundry | Fold one pair of socks |
+| Write 500 words | Write one sentence |
+| Go to the gym | Put on gym clothes |
+| Meditate for 15 minutes | Sit down and take 3 slow breaths |
+| Cook dinner | Put a pan on the stove |
+| Eat more vegetables | Wash one vegetable |
+| Practice guitar | Pick it up and play one chord |
+| Learn Spanish | Review 3 words |
+| Journal every night | Write the date and one line |
+| Keep the kitchen clean | Clear one surface |
+| Track my spending | Log one purchase |
+| Walk 10,000 steps | Walk to the end of the street |
+| Go to bed earlier | Plug my phone in outside the bedroom |
+| Keep in touch with friends | Send one message |
+| Stretch every day | Touch my toes once |
+| Floss | Floss one tooth |
+
+The first five are Clear’s own examples. The habit builder will suggest a two-minute version of yours.
+
+### How to shrink your own habit
+
+- Write the full version with a number. “Read 20 pages.”
+
+- Cut the number to one. One page, one line, one set. That’s often enough.
+
+- If it’s still too big, move to the setup. Mat out, shoes on, notes open.
+
+- Test it against your worst evening. You’re ill, it’s late, a child is awake. Would you still do it? If not, cut again.
+
+- Make sure it’s really part of the habit. Putting on running shoes leads to running. Buying running shoes doesn’t.
+
+### Isn’t this a trick on yourself?
+
+It can feel like one. You know you’re supposed to do more than a page. Clear’s suggestion is to make the limit real for a while: do two minutes, then stop. Stopping while you still want more leaves the habit easy to return to tomorrow.
+
+There’s research on the side of small. In a 2012 paper for family doctors, Gardner, Lally and Wardle note that simple actions, like drinking water, became automatic faster than elaborate ones, like 50 sit-ups. The easy version also gets repeated on days when the hard one wouldn’t.
+
+### When to make the habit bigger
+
+Move up when starting takes no thought. You’ll notice you did it before you decided to. Then grow in phases: shoes on, a ten-minute walk, a run round the block, a proper run. At each step, keep the two-minute version as the fallback. A small day protects the habit better than a day off.
+
+### When the two-minute rule doesn’t fit
+
+- Stopping something. The rule helps you begin. For a habit you want to quit, add friction instead: log out, put it in another room.
+
+- Things that need the full dose. Prescribed medicine and physiotherapy should be done as prescribed.
+
+- Two minutes with no cue. A tiny habit with no fixed moment is still easy to forget. Attach it to something with habit stacking.
+
+### How Ply uses it
+
+When you add a habit in Ply, you write both versions. Today shows two buttons: Did it, for the full one, and Showed up, for the two-minute one. Each is worth one vote for the person you’re becoming, so there’s never a reason to skip a day because you can’t do it properly.
+
+Sources:
+- Clear, J. (2018). Atomic Habits. Avery. https://jamesclear.com/atomic-habits
+- Clear, J. How to stop procrastinating by using the two-minute rule. jamesclear.com. https://jamesclear.com/how-to-stop-procrastinating
+- Gardner, B., Lally, P., & Wardle, J. (2012). Making health habitual. British Journal of General Practice, 62(605), 664–666. https://pmc.ncbi.nlm.nih.gov/articles/PMC3505409/
+
+## Habit stacking: how to choose an anchor that holds
+
+Source: https://chaitanya-shahare.github.io/ply-site/learn/habit-stacking/ (updated 2026-12-24)
+
+Habit stacking means attaching a new habit to something you already do every day. The formula is after I [current habit], I will [new habit]. For example: after I pour my morning coffee, I will read one page. The old habit becomes the reminder, so you don’t need an alarm.
+
+### Where habit stacking comes from
+
+James Clear explains it in chapter 5 of Atomic Habits. He credits the method to BJ Fogg, whose Tiny Habits program calls it anchoring, and the name to a book by S. J. Scott.
+
+It’s a special case of something psychologists have studied for decades: the implementation intention, a plan that says when and where you’ll act. A 2006 meta-analysis by Gollwitzer and Sheeran pooled 94 tests of such plans and found a medium-to-large effect on reaching goals (d = 0.65).
+
+In one experiment with 248 people, a motivational program raised intentions to exercise and didn’t raise exercise by a significant amount. Adding a specific plan for when and where did. Wanting it was already there. The missing part was a moment.
+
+### 20 habit stacking examples
+
+| After I… | I will… |
+|---|---|
+| pour my morning coffee | read one page |
+| turn off my alarm | open the curtains |
+| brush my teeth in the morning | take 3 slow breaths |
+| get out of the shower | stretch for two minutes |
+| sit down at my desk | write one sentence before email |
+| open my laptop | write the one task that matters today |
+| finish lunch | walk to the end of the street |
+| end a video call | stand up and drink water |
+| sit down on the train | review 3 words of Spanish |
+| close my laptop for the day | write one line in my journal |
+| get home and take my shoes off | put my running shoes on |
+| hang up my coat | put my gym bag by the door |
+| start the kettle | do ten squats |
+| put the dinner plates in the sink | clear one surface |
+| load the dishwasher | prepare tomorrow’s lunch |
+| put the children to bed | call or message one friend |
+| pay for something | log the purchase |
+| brush my teeth at night | floss one tooth |
+| plug in my phone | put it outside the bedroom |
+| get into bed | write one good thing from today |
+
+Notice how physical the anchors are. You can point to the second each one ends.
+
+### How to choose a good anchor
+
+- It already happens without effort. List what you do every day without trying: wake, brush, coffee, commute, lunch, shoes off, bed. Your anchor is on that list.
+
+- It has a clear end. “After breakfast” is vague. “After I put my bowl in the sink” is an instant.
+
+- It happens as often as the new habit. A daily habit needs a daily anchor. Stacking it on your Saturday shop gives you one chance a week.
+
+- It’s in the right place. If the book is upstairs and the coffee is downstairs, move the book.
+
+- You have two spare minutes just then. Getting the children out of the door is a reliable event and a terrible anchor.
+
+### A habit stacking template
+
+After I ______ (something I already do), I will ______ (the new habit) at ______ (the place).
+On a bad day I will ______ (the two-minute version).
+
+The place is worth writing down. Clear’s version of an implementation intention names both a time and a location, and a chair or a corner is a cue in itself. Fill the template in with the habit builder and print it if you like paper.
+
+### Four reasons a stack slips
+
+| What happens | Likely cause | Try |
+|---|---|---|
+| You keep forgetting | The anchor is vague | Name the exact moment it ends |
+| You remember and don’t do it | The habit is too big | Use the two-minute version for a week |
+| It works on weekdays only | The anchor vanishes at weekends | Choose one that happens every day, like brushing your teeth |
+| A long chain falls apart | One missed link stops the rest | Keep one new habit per anchor |
+
+### How many habits can you stack?
+
+You’ll see routines of eight or ten habits in a row. They read well and they’re brittle. Add one new habit to one anchor, and add the next when the first happens without thinking. That takes longer than most people expect: see how long it takes to form a habit.
+
+### How Ply uses it
+
+Every habit in Ply is a stack. You set the anchor when you add it, and the card reads “After your coffee → read 10 pages”. The cue arrives around the time you usually vote, moves if you start voting earlier or later, and fades out as the habit sticks. The coffee is meant to take over.
+
+Sources:
+- Clear, J. (2018). Atomic Habits. Avery. https://jamesclear.com/atomic-habits
+- Clear, J. Habit stacking. jamesclear.com. https://jamesclear.com/habit-stacking
+- Gollwitzer, P. M., & Sheeran, P. (2006). Implementation intentions and goal achievement: a meta-analysis of effects and processes. Advances in Experimental Social Psychology, 38, 69–119. https://doi.org/10.1016/S0065-2601(06)38002-1
+- Milne, S., Orbell, S., & Sheeran, P. (2002). Combining motivational and volitional interventions to promote exercise participation. British Journal of Health Psychology, 7, 163–184. https://doi.org/10.1348/135910702169420
+
+## How long does it take to form a habit?
+
+Source: https://chaitanya-shahare.github.io/ply-site/learn/how-long-to-form-a-habit/ (updated 2026-12-24)
+
+About two months is typical. In the best-known study, the median was 66 days, and people ranged from 18 to 254. A 2024 review of 20 studies found medians of 59 to 66 days and averages of 106 to 154. Simple habits, done at the same moment each day, tend to form faster. The 21-day rule has no good evidence behind it.
+
+### Where the 66 days comes from
+
+In 2010, Phillippa Lally and colleagues at University College London published a study of 96 volunteers. Each picked one eating, drinking or activity behavior, tied it to a daily moment such as “after breakfast”, and did it for 12 weeks. Every day they rated how automatic it felt.
+
+Automaticity rose quickly at first, then levelled off. The researchers fitted a curve to each person’s scores and worked out when they would reach 95% of their own plateau. The median was 66 days.
+
+Three details usually get lost:
+
+- The range was 18 to 254 days. The study lasted 84, so the long end is a projection from the curve.
+
+- The sample got small. Of 96 people, 82 gave enough data and the curve fitted 39 of them well.
+
+- It measured a feeling of automaticity. Most of the gain comes well before day 66.
+
+### What newer research adds
+
+A 2024 review by Singh and colleagues covered 20 studies and 2,601 people building health habits. Only four of those studies reported how long it took:
+
+| Source | Typical time | Individual range |
+|---|---|---|
+| Lally et al., 2010 | 66 days (median) | 18 to 254 days |
+| Singh et al., 2024, medians | 59 to 66 days | 4 to 335 days |
+| Singh et al., 2024, averages | 106 to 154 days | 4 to 335 days |
+
+Averages come out higher than medians because a few people take a very long time. If you’re on day 80 and still have to think about it, you’re well inside the normal range.
+
+### The 21-day myth
+
+Gardner, Lally and Wardle trace the number to Psycho-Cybernetics, a 1960 book by the surgeon Maxwell Maltz. He noticed patients took about 21 days to get used to a changed appearance. That’s an observation about adjusting to a new face, and it was repeated until it became a rule about habits. The cost is real: people who expect it to be easy by week four often conclude that something is wrong with them.
+
+### What makes a habit form faster
+
+- Make it simple. Drinking a glass of water became automatic sooner than doing 50 sit-ups. The two-minute rule is a way to choose the simple version.
+
+- Repeat it in the same context. Same moment, same place. Habit stacking gives you both.
+
+- Try the morning. The 2024 review found morning habits generally grew stronger than evening ones.
+
+- Choose it yourself. Self-selected habits did better than assigned ones.
+
+- Find a version you like. How people felt about the behavior also made a difference.
+
+### Does missing a day reset the clock?
+
+No. In Lally’s study, missing one opportunity didn’t materially affect the process, and automaticity picked up again afterwards. What matters is how you treat the next day. Clear’s advice in chapter 16 is never to miss twice.
+
+### Count repetitions, not days
+
+In chapter 11 of Atomic Habits, Clear argues that asking how long is slightly the wrong question. What builds a habit is how many times you’ve done it. Two people can both be on day 60, one with 55 repetitions and one with 12, and only the first has much of a habit.
+
+So a fair plan is this: expect about two months of near-daily practice, count repetitions, and check every week whether it happened without thinking. When the answer has been yes for a couple of weeks, you’re done.
+
+### How Ply uses it
+
+Ply counts votes, one for each check-in, and draws a ring that fills at 66. The number is a guide. Past 60 votes, a weekly review asks whether it happened without thinking. Two weeks of yes and the habit can graduate. If it takes you 110, it takes 110.
+
+Sources:
+- Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology, 40, 998–1009. https://doi.org/10.1002/ejsp.674
+- Singh, B., Murphy, A., Maher, C., & Smith, A. E. (2024). Time to form a habit: a systematic review and meta-analysis. Healthcare, 12(23), 2488. https://pmc.ncbi.nlm.nih.gov/articles/PMC11641623/
+- Gardner, B., Lally, P., & Wardle, J. (2012). Making health habitual. British Journal of General Practice, 62(605), 664–666. https://pmc.ncbi.nlm.nih.gov/articles/PMC3505409/
+- Clear, J. (2018). Atomic Habits. Avery. https://jamesclear.com/atomic-habits
+
+## Habit tracking without streaks
+
+Source: https://chaitanya-shahare.github.io/ply-site/learn/habit-tracker-without-streaks/ (updated 2026-12-24)
+
+You can track a habit without a streak by counting total repetitions and how often you came back after a miss. A streak falls to zero on one bad day. A total never goes down, and in the main study of habit formation, one missed day made no material difference.
+
+### What streaks do well
+
+Streaks deserve a fair hearing. They’re simple, visible, and satisfying to extend. In chapter 16 of Atomic Habits, James Clear recommends habit tracking and tells the story, attributed to Jerry Seinfeld, of marking an X on a calendar every day and not breaking the chain. For some people that’s all it takes. If your streak app is working, keep it.
+
+### What happens when a streak breaks
+
+Jackie Silverman and Alixandra Barasch ran seven studies on this, published in the Journal of Consumer Research. People shown an intact streak were more likely to keep going than people shown a broken one. The effect came from how the log displayed the behavior, separately from what people had really done.
+
+Two details matter for anyone choosing an app. The drop was larger when people blamed themselves for the break. It was smaller when they could repair it.
+
+So a streak counter pays you a little on the good days and charges you on the worst one. The day after a missed day is exactly when a habit needs help, and that’s when the screen says zero.
+
+### Never miss twice
+
+Clear’s answer to missed days is a rule: never miss twice. One miss is an accident. Two is the start of a different habit. It fits the evidence. In Lally’s 2010 study of habit formation, missing one opportunity didn’t materially affect the process.
+
+The rule moves your attention from the perfect run behind you to the one day ahead. Here’s how to use it:
+
+- After one miss, do the smallest version the next day. One page. Shoes on. The two-minute version exists for this.
+
+- After two, ask what got in the way. Forgot, no time, didn’t feel like it, too hard, pointless. Each has a different fix.
+
+- Change one thing. Move the cue, cut the habit down, or fix the place. “Try harder” doesn’t count.
+
+| What got in the way | The law it points to | One fix |
+|---|---|---|
+| I forgot | Make it obvious | Pick a sharper anchor with habit stacking |
+| I had no time | Make it obvious | Move it to a moment you do have |
+| I didn’t feel like it | Make it attractive | Reread why you started, or pair it with something you enjoy |
+| It was too hard | Make it easy | Do the two-minute version for a week |
+| It didn’t feel worth it | Make it satisfying | Add a small, immediate reward |
+| Life happened | None of them | Mark the days as paused and carry on |
+
+### Four things to count instead of a streak
+
+- Total repetitions. Forty-one is forty-one, whatever happened yesterday. This is closest to how habits form.
+
+- Comebacks. How many times you returned the day after a gap. It turns the worst day into one you can win.
+
+- Weekly frequency. Five of the last seven days. Better than a streak, though it can become a percentage to protect.
+
+- How automatic it feels. Once a week, ask whether it happened without thinking. That’s the thing you’re trying to change.
+
+### How to choose a habit tracker without streaks
+
+Four questions to ask of any app, ours included:
+
+- What does the main screen show the morning after you miss?
+
+- Does a small effort count, or only the full target?
+
+- Can you mark illness or travel honestly, without it counting as a failure?
+
+- Does it limit how many habits you add, or reward you for adding more?
+
+There are other good options. OpenHabitTracker leaves streaks off by default and shows how overdue a habit is. Many trackers with streaks have a vacation or skip setting. A paper calendar works too, if you count the marks and ignore the gaps.
+
+### How Ply handles it
+
+We make Ply, so weigh this accordingly. It shows total votes for an identity and counts bounce-backs. Yesterday can be logged until noon, then the record is fixed. Two gaps in a row open a short check based on the table above. There’s no streak number anywhere, and no setting to add one.
+
+If a visible chain is what gets you out of bed, a streak app will suit you better.
+
+Sources:
+- Silverman, J., & Barasch, A. (2023). On or off track: how (broken) streaks affect consumer decisions. Journal of Consumer Research, 49(6), 1095–1117. https://doi.org/10.1093/jcr/ucac029
+- Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology, 40, 998–1009. https://doi.org/10.1002/ejsp.674
+- Clear, J. (2018). Atomic Habits. Avery. https://jamesclear.com/atomic-habits
