@@ -25,7 +25,7 @@
 
 **What makes Ply a minimal habit tracker?** There’s less to look after. You get one screen, three habits at most and two buttons per habit. There are no charts to read, no badges and no percentages. If you want to log ten things a day, a different daily habit tracker will suit you better.
 
-**Is Ply free?** Yes, and not as a trial. Three habits, every vote, cues, widgets, the Watch app and export to JSON or CSV stay free for good. Ply Keep is optional: $19.99 a year after a 30-day free trial, or $39.99 for a lifetime. It adds pearl finishes, a yearly letter and your history as a book.
+**Is Ply free?** Yes, and not as a trial. Three habits, every vote, cues, widgets, the Watch app and export to JSON or CSV stay free for good. Ply Keep is optional: $19.99 a year after a one-month free trial, or $39.99 for a lifetime. It adds pearl finishes, a letter every month and every year, and your history as a book.
 
 **What happens if I stop paying for Ply Keep?** You lose the Keep extras. Your habits, votes and answers stay, and the free app carries on as before. The yearly plan renews until you cancel it in your Apple Account settings. How to cancel.
 
