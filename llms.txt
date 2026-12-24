@@ -13,24 +13,24 @@
 
 ## Guides
 
-- [Identity-based habits](https://chaitanya-shahare.github.io/ply-site/learn/identity-based-habits/): Identity-based habits start from who you want to be instead of what you want to get. What that means, 24 examples, and how to choose one that holds.
-- [The two-minute rule](https://chaitanya-shahare.github.io/ply-site/learn/two-minute-rule/): The two-minute rule from Atomic Habits: scale a new habit down until it takes two minutes or less. 20 examples, how to grow it, and when it doesn’t fit.
-- [Habit stacking](https://chaitanya-shahare.github.io/ply-site/learn/habit-stacking/): Habit stacking attaches a new habit to one you already do: after I [current habit], I will [new habit]. 20 examples, a template, and how to fix a weak stack.
-- [How long to form a habit](https://chaitanya-shahare.github.io/ply-site/learn/how-long-to-form-a-habit/): About two months is typical, but one study’s range ran from 18 to 254 days. What the 66-day figure measured, what newer research adds, and what speeds it up.
-- [Tracking without streaks](https://chaitanya-shahare.github.io/ply-site/learn/habit-tracker-without-streaks/): Streaks motivate until they break. What research says about broken streaks, the never-miss-twice rule, and four things a habit tracker can count instead.
+- [Identity-based habits](https://chaitanyashahare.com/ply-site/learn/identity-based-habits/): Identity-based habits start from who you want to be instead of what you want to get. What that means, 24 examples, and how to choose one that holds.
+- [The two-minute rule](https://chaitanyashahare.com/ply-site/learn/two-minute-rule/): The two-minute rule from Atomic Habits: scale a new habit down until it takes two minutes or less. 20 examples, how to grow it, and when it doesn’t fit.
+- [Habit stacking](https://chaitanyashahare.com/ply-site/learn/habit-stacking/): Habit stacking attaches a new habit to one you already do: after I [current habit], I will [new habit]. 20 examples, a template, and how to fix a weak stack.
+- [How long to form a habit](https://chaitanyashahare.com/ply-site/learn/how-long-to-form-a-habit/): About two months is typical, but one study’s range ran from 18 to 254 days. What the 66-day figure measured, what newer research adds, and what speeds it up.
+- [Tracking without streaks](https://chaitanyashahare.com/ply-site/learn/habit-tracker-without-streaks/): Streaks motivate until they break. What research says about broken streaks, the never-miss-twice rule, and four things a habit tracker can count instead.
 
 ## Tools
 
-- [Two-minute habit builder](https://chaitanya-shahare.github.io/ply-site/tools/habit-builder/): Free habit builder. Turn a goal into an identity-based habit with a cue and a two-minute version for bad days. Copy it or print it. No sign-up.
+- [Two-minute habit builder](https://chaitanyashahare.com/ply-site/tools/habit-builder/): Free habit builder. Turn a goal into an identity-based habit with a cue and a two-minute version for bad days. Copy it or print it. No sign-up.
 
 ## About Ply
 
-- [Ply and Atomic Habits](https://chaitanya-shahare.github.io/ply-site/atomic-habits-app/): How each idea in the book appears in the app, and how Ply differs from Atoms.
-- [Support](https://chaitanya-shahare.github.io/ply-site/support/): Help and contact.
-- [Privacy policy](https://chaitanya-shahare.github.io/ply-site/privacy/): What is collected, and how to turn it off.
-- [Terms of use](https://chaitanya-shahare.github.io/ply-site/terms/): Licence, purchase and refunds.
-- [Press kit](https://chaitanya-shahare.github.io/ply-site/press/): Icon, screenshots and facts.
+- [Ply and Atomic Habits](https://chaitanyashahare.com/ply-site/atomic-habits-app/): How each idea in the book appears in the app, and how Ply differs from Atoms.
+- [Support](https://chaitanyashahare.com/ply-site/support/): Help and contact.
+- [Privacy policy](https://chaitanyashahare.com/ply-site/privacy/): What is collected, and how to turn it off.
+- [Terms of use](https://chaitanyashahare.com/ply-site/terms/): Licence, purchase and refunds.
+- [Press kit](https://chaitanyashahare.com/ply-site/press/): Icon, screenshots and facts.
 
 ## Optional
 
-- [Full text](https://chaitanya-shahare.github.io/ply-site/llms-full.txt): All five guides and the FAQ in one file.
+- [Full text](https://chaitanyashahare.com/ply-site/llms-full.txt): All five guides and the FAQ in one file.

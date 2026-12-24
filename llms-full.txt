@@ -29,7 +29,7 @@
 
 ## Identity-based habits, with 24 examples
 
-Source: https://chaitanya-shahare.github.io/ply-site/learn/identity-based-habits/ (updated 2026-12-24)
+Source: https://chaitanyashahare.com/ply-site/learn/identity-based-habits/ (updated 2026-12-24)
 
 An identity-based habit starts from the person you want to become, then uses small actions as evidence. “I want to read 30 books” is an outcome. “I’m a reader” is an identity, and one page tonight is proof of it. The idea comes from chapter 2 of Atomic Habits by James Clear.
 
@@ -107,7 +107,7 @@ Sources:
 
 ## The two-minute rule: make the habit small enough to start
 
-Source: https://chaitanya-shahare.github.io/ply-site/learn/two-minute-rule/ (updated 2026-12-24)
+Source: https://chaitanyashahare.com/ply-site/learn/two-minute-rule/ (updated 2026-12-24)
 
 The two-minute rule says a new habit should take less than two minutes to do. “Read before bed” becomes “read one page”. The point is to practice starting, because you can’t improve a habit you don’t have yet. It comes from chapter 13 of Atomic Habits.
 
@@ -189,7 +189,7 @@ Sources:
 
 ## Habit stacking: how to choose an anchor that holds
 
-Source: https://chaitanya-shahare.github.io/ply-site/learn/habit-stacking/ (updated 2026-12-24)
+Source: https://chaitanyashahare.com/ply-site/learn/habit-stacking/ (updated 2026-12-24)
 
 Habit stacking means attaching a new habit to something you already do every day. The formula is after I [current habit], I will [new habit]. For example: after I pour my morning coffee, I will read one page. The old habit becomes the reminder, so you don’t need an alarm.
 
@@ -272,7 +272,7 @@ Sources:
 
 ## How long does it take to form a habit?
 
-Source: https://chaitanya-shahare.github.io/ply-site/learn/how-long-to-form-a-habit/ (updated 2026-12-24)
+Source: https://chaitanyashahare.com/ply-site/learn/how-long-to-form-a-habit/ (updated 2026-12-24)
 
 About two months is typical. In the best-known study, the median was 66 days, and people ranged from 18 to 254. A 2024 review of 20 studies found medians of 59 to 66 days and averages of 106 to 154. Simple habits, done at the same moment each day, tend to form faster. The 21-day rule has no good evidence behind it.
 
@@ -340,7 +340,7 @@ Sources:
 
 ## Habit tracking without streaks
 
-Source: https://chaitanya-shahare.github.io/ply-site/learn/habit-tracker-without-streaks/ (updated 2026-12-24)
+Source: https://chaitanyashahare.com/ply-site/learn/habit-tracker-without-streaks/ (updated 2026-12-24)
 
 You can track a habit without a streak by counting total repetitions and how often you came back after a miss. A streak falls to zero on one bad day. A total never goes down, and in the main study of habit formation, one missed day made no material difference.
 
